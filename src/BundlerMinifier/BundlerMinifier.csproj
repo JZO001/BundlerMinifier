@@ -3,12 +3,12 @@
   <Import Project="..\common.props" />
 
   <PropertyGroup>
-    <TargetFrameworks>net472;netstandard2.0;net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net472;netstandard2.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <Title>Bundler &amp; Minifier (Forge version)</Title>
     <PackageId>Forge.BuildBundlerMinifier</PackageId>
 
-    <Version>4.0.3</Version>
-    <AssemblyOriginatorKeyFile>..\..\..\..\..\TFS\Forge\.Documents\Forge.pfx</AssemblyOriginatorKeyFile>
+    <Version>4.0.4</Version>
+    <AssemblyOriginatorKeyFile>..\..\..\Forge\.Legacy\.Documents\Forge.pfx</AssemblyOriginatorKeyFile>
     <SignAssembly>true</SignAssembly>
     <ProjectGuid>{9C5B1218-32D8-41DA-954C-62B1D3CCA096}</ProjectGuid>
 
@@ -38,7 +38,7 @@
     <PackageReference Include="Microsoft.Build.Framework" Version="18.0.2" PrivateAssets="All" />
     <PackageReference Include="Microsoft.Build.Utilities.Core" Version="18.0.2" PrivateAssets="All" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" PrivateAssets="All" />
-    <PackageReference Include="NUglify" Version="1.22.0" PrivateAssets="All" />
+    <PackageReference Include="NUglify" Version="1.24.1" PrivateAssets="All" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
